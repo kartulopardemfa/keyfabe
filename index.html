@@ -1,84 +1,26 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>keyfabe | fabricated reality</title>
-    
-    <!-- Typography -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-    
-    <!-- Tailwind -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        'paper': '#f0f0e6',
-                        'ink': '#1a1a1a',
-                        'cyan-bright': '#00a8ff',
-                        'orange-bright': '#ff4719',
-                        'mustard': '#e6b31e',
-                    },
-                    fontFamily: {
-                        sans: ['"Space Grotesk"', 'sans-serif'],
-                        mono: ['"DM Mono"', 'monospace'],
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        /* Custom Scrollbar for that raw feel */
-        ::-webkit-scrollbar {
-            width: 12px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #f0f0e6;
-            border-left: 2px solid #1a1a1a;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #ff4719;
-            border: 2px solid #1a1a1a;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: #00a8ff;
-        }
-        
-        ::selection {
-            background: #ff4719;
-            color: white;
-        }
-        
-        html {
-            scroll-behavior: smooth;
-        }
-
-        @keyframes scroll {
-            0% { transform: translateX(0); }
-            100% { transform: translateX(-50%); }
-        }
-    </style>
-<script type="importmap">
-{
-  "imports": {
-    "three": "https://aistudiocdn.com/three@^0.181.2",
-    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
-    "react/": "https://aistudiocdn.com/react@^19.2.0/",
-    "react": "https://aistudiocdn.com/react@^19.2.0",
-    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
-    "gsap/": "https://aistudiocdn.com/gsap@^3.13.0/",
-    "gsap": "https://aistudiocdn.com/gsap@^3.13.0"
-  }
-}
-</script>
-<link rel="stylesheet" href="/index.css">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#fffaf0" />
+    <title>keyfabe — Graphic tees from a parallel ad break</title>
+    <meta
+      name="description"
+      content="Tune in to keyfabe. Shop illustrated graphic tees and explore the original prints behind Spaghetti Wallet, Sisyphus Sour Spheres and Brutal-O’s."
+    />
+    <meta property="og:title" content="keyfabe — Graphic tees from a parallel ad break" />
+    <meta
+      property="og:description"
+      content="Fictional commercials. Original graphics. Explore the keyfabe collection."
+    />
+    <link rel="icon" href="/favicon.svg" />
+    <link rel="preload" as="image" href="/studio.webp" />
+    <link rel="preload" as="image" href="/print1.webp" />
+  </head>
+  <body>
     <div id="root"></div>
-<script type="module" src="/index.tsx"></script>
-</body>
+    <noscript>Turn on JavaScript to browse the interactive keyfabe shop.</noscript>
+    <script type="module" src="/index.tsx"></script>
+  </body>
 </html>

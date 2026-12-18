@@ -1,15 +1,7 @@
-import React from 'react';
-import ReactDOM from 'react-dom/client';
-import App from './App';
-
-const rootElement = document.getElementById('root');
-if (!rootElement) {
-  throw new Error("Could not find root element to mount to");
-}
-
-const root = ReactDOM.createRoot(rootElement);
-root.render(
-  <React.StrictMode>
-    <App />
-  </React.StrictMode>
-);
+import { createRoot } from 'react-dom/client'
+import '@fontsource/anton/latin-400.css'
+import '@fontsource-variable/space-grotesk/index.css'
+import '@fontsource/dm-mono/latin-500.css'
+import './style.css'
+import App from './App'
+createRoot(document.getElementById('root')!).render(<App />)
